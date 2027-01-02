@@ -8,12 +8,12 @@ tools used- . power bi ,. DAX, . Data visualization.
 
 Key performance indicator ( KPIs)
 
-total employees
-ATTRITION RATE(%)
-EMPLOYEES LEFT
-ACTIVE EMPLOYEES
-AVERAGE AGE
-DASHBOARD ANALYSIS
+total employees,
+ATTRITION RATE(%),
+EMPLOYEES LEFT,
+ACTIVE EMPLOYEES,
+AVERAGE AGE,
+DASHBOARD ANALYSIS,
 
 The Dashboard covers:
 
